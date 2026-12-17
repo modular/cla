@@ -1911,6 +1911,14 @@
       "created_at": "2026-12-15T01:30:54Z",
       "repoId": 634043200,
       "pullRequestNo": 8032
+    },
+    {
+      "name": "haruno-haru",
+      "id": 335023291,
+      "comment_id": 7814757172,
+      "created_at": "2026-12-17T17:32:49Z",
+      "repoId": 634043200,
+      "pullRequestNo": 8081
     }
   ]
 }
